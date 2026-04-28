@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4169E1;
+  --color-primary-soft: #E8EEFF;
+  --color-success: #00B42A;
+  --color-success-soft: #E6F8EB;
+  --color-warning: #FF7D00;
+  --color-warning-soft: #FFF2E6;
+  --color-danger: #F53F3F;
+  --color-danger-soft: #FFEEED;
+  --color-bg-app: #F0F2F5;
+  --color-bg-card: #FFFFFF;
+  --color-text-primary: #1D2129;
+  --color-text-secondary: #86909C;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans SC", ui-sans-serif, system-ui;
+  --radius-app: 32px;
+  --radius-card: 24px;
+  --radius-item: 16px;
+  --shadow-soft: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-bg-app)] text-[var(--color-text-primary)] font-sans antialiased;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5E6EB;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C9CDD4;
+}
